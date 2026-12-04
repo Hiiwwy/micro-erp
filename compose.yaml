@@ -1,0 +1,11 @@
+services:
+  app:
+    build: .
+    init: true
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - studio-data:/var/lib/micro-erp
+volumes:
+  studio-data:
